@@ -340,6 +340,7 @@ body.is-ready .hero__foot .btn { opacity: 1; transform: none; }
   .hs__progress { display: none; }
   .hs__track { width: auto; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 1rem; transform: none !important; scrollbar-width: none; }
   .hs__track::-webkit-scrollbar { display: none; }
+  .hs__track { padding-inline: 11vw; scroll-padding-inline: 11vw; gap: 1rem; }
   .hs__card { width: 78vw; scroll-snap-align: center; }
   .hs__img { height: auto; aspect-ratio: 4/4.6; }
   .hs { height: auto !important; }
