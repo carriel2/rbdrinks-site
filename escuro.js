@@ -161,6 +161,11 @@ function frame() {
 }
 requestAnimationFrame(frame);
 
+// ---------- Depoimentos: duplica os guardanapos para o loop contínuo ----------
+if (!reduce) $$(".reviews__track").forEach((t) => {
+  $$(".nap", t).forEach((n) => { const c = n.cloneNode(true); c.setAttribute("aria-hidden", "true"); t.appendChild(c); });
+});
+
 // ---------- Lightbox ----------
 const imgs = $$("#gallery img");
 const lb = $("#lightbox");
